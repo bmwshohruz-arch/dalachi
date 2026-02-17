@@ -1,0 +1,8 @@
+{
+  "name": "Dalachi",
+  "description": "O'zbekistonning dehqon va xaridorlarni bog'lovchi farm-to-table platformasi. To'g'ridan-to'g'ri sotuvlar va aqlli logistika.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
